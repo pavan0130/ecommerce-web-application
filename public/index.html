@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEase - E-Commerce Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <a href="/" class="navbar-brand">🛍️ ShopEase</a>
+    <ul class="navbar-links" id="nav-links">
+      <li><a href="#" onclick="navigate('home')">Home</a></li>
+      <li><a href="#" onclick="navigate('cart')">Cart</a></li>
+      <li><a href="#" onclick="navigate('orders')">Orders</a></li>
+      <li class="hidden" id="admin-nav"><a href="#" onclick="navigate('admin')" style="color: #f59e0b;">Admin</a></li>
+    </ul>
+    <div class="navbar-right">
+      <a href="#" onclick="navigate('cart')" class="cart-badge">
+        🛒
+        <span class="cart-count hidden" id="cart-count">0</span>
+      </a>
+      <span id="nav-username" class="hidden" style="font-weight:600;font-size:0.9rem;color:var(--gray-700);"></span>
+      <span id="nav-role" class="hidden"></span>
+      <button id="logout-btn" class="btn btn-sm btn-secondary hidden">Logout</button>
+      <a href="/login.html" id="login-link" class="btn btn-sm btn-primary">Login</a>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <div id="app" class="container">
+    <div class="empty-state">
+      <div class="icon">🛍️</div>
+      <h3>Welcome to ShopEase!</h3>
+      <p>Browse our products and start shopping.</p>
+      <div class="mt-2">
+        <a href="/login.html" class="btn btn-primary">Login to Start</a>
+        <a href="/register.html" class="btn btn-outline">Create Account</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
